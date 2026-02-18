@@ -120,6 +120,7 @@ test("Id = 13 [RestFul-Booker > booking] Verify that the user is able to partial
     const partialUpdateBookingJsonResp = await partialUpdateBookingResp.json();
     console.log(partialUpdateBookingJsonResp);
     expect(partialUpdateBookingResp.status()).toBe(200);
+    expect(partialUpdateBookingResp.status()).toBe(200);
     expect(partialUpdateBookingJsonResp.firstname).toMatch(restfulApiData.partial_booking.firstname)
     expect(partialUpdateBookingJsonResp.lastname).toMatch(restfulApiData.partial_booking.lastname)
 })
